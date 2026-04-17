@@ -1,0 +1,70 @@
+.app {
+  width: 590px;
+  margin-top: 28px;
+  margin-left: 18px;
+}
+
+.app h2 {
+  margin: 0 0 30px 6px;
+  font-size: 20px;
+  font-weight: normal;
+  letter-spacing: 0;
+}
+
+.app-list {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+.app-list a {
+  display: block;
+  line-height: 0;
+}
+
+img {
+  width: 115px;
+  height: 52px;
+  box-sizing: border-box;
+  object-fit: contain;
+  border: 1px solid #999;
+  padding: 9px 8px;
+}
+
+img.nf {
+  border: none;
+  padding: 0;
+  object-fit: cover;
+}
+
+img.hb {
+  padding: 9px 7px;
+}
+
+img.hu {
+  padding: 6px 8px;
+}
+
+img.pr {
+  padding: 7px 8px;
+}
+
+div h3 {
+  width: 260px;
+  margin-top: 26px;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 17px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.selection-placeholder {
+  height: 52px;
+}
+
+div h3 span {
+  color: rgb(28, 59, 85);
+  font-weight: bold;
+  margin-left: 10px;
+}
